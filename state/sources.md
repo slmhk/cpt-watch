@@ -768,3 +768,11 @@ BATES — TWO MORE DEAD ENDS, 3 Dec 00:15 UTC (00:00 UTC weekly-cadence retry): 
 GEORGETOWN — PAGE REWRITTEN, 3 Dec 00:15 UTC: internationalservices.georgetown.edu/students/employment/cpt/ no longer carries the 17 Nov court-ruling acknowledgment or the "will communicate eligibility updates by December 8" line it had as of the 1 Dec 06:12 UTC run — the page now just says programs are "currently reviewing their experiential learning options," no date given. Not necessarily a policy reversal; could be routine page tidying after the promised date lapsed without an announcement. Worth a closer look next rotation to see if the CPT-eligible program list actually changed, rather than just the acknowledgment text disappearing.
 
 ZHIHU CADENCE, 3 Dec 00:15 UTC: not due (last searched 2 Dec 12:10 UTC, two runs ago, within the every-2-3-run window) — skipped this run per the logged cadence.
+
+ZHIHU CADENCE, searched 3 Dec 06:09 UTC (due: three runs after the 2 Dec 12:10 UTC search) — same known items only (UCB/UCSD August pause story, a DSO-liability explainer, the out-of-scope duration-of-status/4-year-cap pieces); nothing new.
+
+UT DALLAS — RECURRING NEWSLETTER PATTERN, 3 Dec 06:09 UTC: ISSO posts a dated monthly roundup at isso.utdallas.edu/YYYY/MM/DD/immigration-news-month-YYYY/ (this run found .../2026/12/02/immigration-news-december-2026/, which reaffirmed the 17 Nov CPT stay under a "Breaking News" CPT item) — worth searching for the current month's edition of this page at UT Dallas each rotation, in addition to the main ISSO CPT page, since it tends to carry the freshest dated confirmation.
+
+UNIVERSITY AT BUFFALO — FIRST 403, 3 Dec 06:09 UTC: buffalo.edu/international-student-services/.../curricular-practical-training--cpt-.html 403'd to direct WebFetch for the first time (no prior BLOCKED history); fell back to a WebSearch summary of the same URL (provenance already established), which read unchanged. Not added to BLOCKED yet — one failure only; retry a direct fetch next rotation before treating it as durable.
+
+WILLIAMS — DURABLE BLOCK RECONFIRMED, 3 Dec 06:09 UTC: iss.williams.edu/employment-taxes/cpt/ 403'd to direct WebFetch again (consistent with the standing block since 18 Sept); WebSearch-snippet route remains the only viable verification path, content still standard/unchanged.

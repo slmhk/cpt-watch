@@ -776,3 +776,9 @@ UT DALLAS — RECURRING NEWSLETTER PATTERN, 3 Dec 06:09 UTC: ISSO posts a dated 
 UNIVERSITY AT BUFFALO — FIRST 403, 3 Dec 06:09 UTC: buffalo.edu/international-student-services/.../curricular-practical-training--cpt-.html 403'd to direct WebFetch for the first time (no prior BLOCKED history); fell back to a WebSearch summary of the same URL (provenance already established), which read unchanged. Not added to BLOCKED yet — one failure only; retry a direct fetch next rotation before treating it as durable.
 
 WILLIAMS — DURABLE BLOCK RECONFIRMED, 3 Dec 06:09 UTC: iss.williams.edu/employment-taxes/cpt/ 403'd to direct WebFetch again (consistent with the standing block since 18 Sept); WebSearch-snippet route remains the only viable verification path, content still standard/unchanged.
+
+ZHIHU CADENCE, searched 3 Dec 18:10 UTC (two runs after the 3 Dec 06:09 UTC search, within the every-2-3-run window) — same known items only; nothing new naming a tracked school or development.
+
+DHS CPT-GUIDANCE TRIPWIRE — reliable search phrase confirmed again, 3 Dec 18:10 UTC: searching the exact phrase `SEVP "plans to release draft guidance" CPT studyinthestates.dhs.gov` surfaced the real curricular-practical-training-guidance page as the top result, same fix as the 25 Nov/26 Nov notes — keep using an exact-phrase search for this tripwire rather than a generic domain search, which keeps surfacing student-employment-overview instead.
+
+HARVARD/WEST VIRGINIA — STILL DURABLY BLOCKED, 3 Dec 18:10 UTC: hio.harvard.edu and isss.wvu.edu both 403'd to direct WebFetch again on rotation; no change in technique, continue via WebSearch snippet for both.

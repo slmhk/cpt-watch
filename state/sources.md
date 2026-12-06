@@ -817,3 +817,5 @@ UNLV — DON'T CONFLATE THE SEPT 14 D/S INJUNCTION WITH THE NOV 17 CPT RULING, 6
 ZHIHU CADENCE, searched 5 Dec 06:11 UTC (two runs after the 4 Dec 18:16 UTC search, within the every-2-3-run window) — same known items only (UCB/UCSD August pause coverage, "大纽约地区CPT名校爆雷" piece, generic Day-1 CPT/OPT explainers); nothing new naming a tracked school or development.
 
 LEHIGH PAGE UPDATED, 6 Dec 06:10 UTC: global.lehigh.edu/oiss/current-students/off-campus-employment/curricular-practical-training-cpt (previously read 1 Dec as a generic pause citing unspecified "recent SEVP guidance," no BCM number, no ruling mention) now explicitly names the 17 Nov 2026 injunction and calls it temporary/non-final, while still telling students to "wait for further guidance" before submitting non-required CPT requests — joined the acknowledged-without-change cohort (Columbia/Penn/Michigan/UCI/UCSD/BU/Georgetown/JHU/Sewanee/MIT) rather than reverting. Worth a verbatim re-read next rotation in case "further guidance" lands.
+
+ZHIHU CADENCE, 6 Dec 12:08 UTC: not due (last searched 6 Dec 06:10 UTC, one run ago, within the every-2-3-run window) — skipped this run per the logged cadence.

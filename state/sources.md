@@ -842,3 +842,7 @@ PARKED BACKLOG, 8 Dec 00:08 UTC (00:00 UTC window): Denison re-tried (my.iss.den
 
 ROTATION, 8 Dec 06:08 UTC: San Francisco State and Occidental (both unstated, tied oldest at 1 Dec) plus Wellesley and University of Oklahoma (both 2 Dec) re-verified unchanged. Oklahoma's ou.edu CPT page shows a new "Updated 12/7/2026" stamp but the same Fall-2026-closed/Spring-2027-reopen text as 30 Nov — a reminder that a page's own "last updated" stamp can refresh without the substance changing; always read the operative sentences, not just the date, before concluding a change.
 ZHIHU CADENCE, 8 Dec 06:08 UTC: searched (last searched 7 Dec 18:08 UTC, two runs prior) — same known items only; nothing new.
+
+COOPER UNION — newly found 8 Dec 12:11 UTC via the .edu sweep: cooper.edu/admissions/international/Changes-to-CPT-policy is ISSO's own dated-updates page (24 Aug suspension notice, 17 Nov injunction-acknowledgment update), fetched cleanly on first attempt. Use this exact URL going forward for Cooper Union.
+
+ZHIHU CADENCE, 8 Dec 12:11 UTC: not due (last searched 8 Dec 06:08 UTC, one run ago, within the every-2-3-run window) — skipped this run per the logged cadence.

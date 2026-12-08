@@ -846,3 +846,8 @@ ZHIHU CADENCE, 8 Dec 06:08 UTC: searched (last searched 7 Dec 18:08 UTC, two run
 COOPER UNION — newly found 8 Dec 12:11 UTC via the .edu sweep: cooper.edu/admissions/international/Changes-to-CPT-policy is ISSO's own dated-updates page (24 Aug suspension notice, 17 Nov injunction-acknowledgment update), fetched cleanly on first attempt. Use this exact URL going forward for Cooper Union.
 
 ZHIHU CADENCE, 8 Dec 12:11 UTC: not due (last searched 8 Dec 06:08 UTC, one run ago, within the every-2-3-run window) — skipped this run per the logged cadence.
+
+DON'T CONFLATE AAU v. DHS WITH PRESIDENTS' ALLIANCE v. DHS, 8 Dec 18:08 UTC: a Federal Register/appeal glance surfaced that "Presidents' Alliance v. DHS" is on appeal to the First Circuit — this is a separate case from this tracker's AAU v. DHS (No. 1:26-cv-14520, D. Mass., Judge Kobick's 17 Nov CPT injunction); don't read a Presidents' Alliance appeal docket update as a DHS appeal in the CPT case itself.
+ZHIHU CADENCE, 8 Dec 18:08 UTC: searched (last searched 8 Dec 06:08 UTC, two runs prior) — same known items only; nothing new.
+ROTATION, 8 Dec 18:08 UTC: direct-fetched UT Southwestern, Ohio State, Caltech and Rice cleanly, all unchanged. Note: Rice's oiss.rice.edu/fscholar page carries a "RULE VACATED BY COURT ORDER" banner that is about duration-of-status/academic-mobility, not CPT — don't mistake it for a CPT tripwire event.
+REMINDER — don't record staff names, 8 Dec 18:08 UTC: a general WebSearch for Claremont McKenna's CPT process surfaced a search-engine-summarized staff DSO name from the SIE FAQ page; per the no-personal-names rule this is never written into any tracked file (school/office only, e.g. "the CMC DSO").

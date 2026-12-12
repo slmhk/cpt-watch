@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-12T12:09:07Z",
+ "updatedAt": "2026-12-12T18:10:01Z",
  "updatedBy": "scheduled run",
  "runDate": "2026-12-12",
- "headline": "No school changed tier this run. DHS's tripwires, Tufts and Claremont McKenna unchanged; still five already-granted-CPT cancellations, 24 full reversions; no new counter-trend.",
+ "headline": "New retroactive cancellation: Wayne State's own page says a Fall 2026 CPT authorisation \"will be rescinded\" if documentation doesn't meet the updated standard, and some authorisations were already canceled — a sixth school. CU Boulder and UC Davis also reverted to pre-August standards (26 full reversions). DHS's tripwires, Tufts and Claremont McKenna unchanged.",
  "tripwires": [
   {
    "name": "DHS SEVIS Help Hub CPT page",
@@ -17,12 +17,12 @@
   {
    "name": "Federal Register rulemaking on CPT",
    "status": "tripped",
-   "detail": "RULING, 17 Nov 2026: US District Judge Julia Kobick (D. Mass.) granted a preliminary injunction and stay of agency action in Association of American Universities et al. v. DHS (No. 1:26-cv-14520), barring DHS from enforcing the Aug 12/24 SEVP CPT guidance as likely arbitrary and capricious under the APA — per Dartmouth's own page, the stay covers \"both prospectively and with respect to conduct and approvals that occurred prior to the issuance of the broadcasts.\" Not a final ruling; DHS may appeal. As of 12 Dec 06:09 UTC, no confirmed DHS notice of appeal and no CPT-specific Federal Register rulemaking — a fresh search this run again found only the standing McGuireWoods/NixonPeabody alerts on the separate duration-of-status First Circuit appeal and standing AAU court-filing PDFs, with no reporting of an appeal of the CPT injunction itself.\n\nTwenty-four schools have fully reverted to pre-August standards: Buffalo, Alabama, UT Dallas, UC Berkeley, Middlebury, George Washington, Minnesota, Pittsburgh, Northwestern, UT Southwestern, Ohio State, Yale, RPI, California State University Long Beach, Smith, University of Arizona, University of Oregon, University of Washington (effective 7 Dec), University of Wisconsin–Madison (effective Spring 2027), California State University East Bay, Columbia, Harvard, Illinois Institute of Technology and, newly, UC San Diego (effective 14 Dec) — most citing the ruling directly on their own pages, but Northwestern, RPI, Smith, Oregon and East Bay reverted silently without naming it, and Columbia's and Harvard's resumptions are each confirmed only via their own student newspapers rather than a direct page read (isso.columbia.edu and hio.harvard.edu both still 403'd/stale). Wisconsin–Madison is the first to state its reopened CPT is explicitly conditional: authorizations issued after the injunction \"may be revoked\" if the litigation or other federal action changes the requirements. Harvard's resumption came by a 20 Nov student email, not a page update, and sits alongside a standing per-school split (College/Med/GSD/GSAS previously halted, other schools continuing) not yet reconciled. A separate group has acknowledged the ruling without changing processing: Penn, Michigan, UC Irvine, Boston University, Georgetown, Johns Hopkins, Sewanee, Lehigh and MIT (MIT's own cancellations stand). Cornell and Washington University in St. Louis have reopened only narrower categories short of full reversion. No reversal of the ruling itself; University of Oklahoma and University of Georgia have each tightened their own CPT posture independently of the litigation."
+   "detail": "RULING, 17 Nov 2026: US District Judge Julia Kobick (D. Mass.) granted a preliminary injunction and stay of agency action in Association of American Universities et al. v. DHS (No. 1:26-cv-14520), barring DHS from enforcing the Aug 12/24 SEVP CPT guidance as likely arbitrary and capricious under the APA — per Dartmouth's own page, the stay covers \"both prospectively and with respect to conduct and approvals that occurred prior to the issuance of the broadcasts.\" Not a final ruling; DHS may appeal. As of 12 Dec 06:09 UTC, no confirmed DHS notice of appeal and no CPT-specific Federal Register rulemaking — a fresh search this run again found only the standing McGuireWoods/NixonPeabody alerts on the separate duration-of-status First Circuit appeal and standing AAU court-filing PDFs, with no reporting of an appeal of the CPT injunction itself.\n\nTwenty-six schools have fully reverted to pre-August standards: Buffalo, Alabama, UT Dallas, UC Berkeley, Middlebury, George Washington, Minnesota, Pittsburgh, Northwestern, UT Southwestern, Ohio State, Yale, RPI, California State University Long Beach, Smith, University of Arizona, University of Oregon, University of Washington (effective 7 Dec), University of Wisconsin–Madison (effective Spring 2027), California State University East Bay, Columbia, Harvard, Illinois Institute of Technology, UC San Diego (effective 14 Dec) and, newly, CU Boulder (11/19/2026 notice, direct-fetched) and UC Davis (23 Nov notice on Course Credit CPT, confirmed via two independent search-snippet reads after direct fetch 403'd) — most citing the ruling directly on their own pages, but Northwestern, RPI, Smith, Oregon and East Bay reverted silently without naming it, and Columbia's and Harvard's resumptions are each confirmed only via their own student newspapers rather than a direct page read (isso.columbia.edu and hio.harvard.edu both still 403'd/stale). Wisconsin–Madison is the first to state its reopened CPT is explicitly conditional: authorizations issued after the injunction \"may be revoked\" if the litigation or other federal action changes the requirements. Harvard's resumption came by a 20 Nov student email, not a page update, and sits alongside a standing per-school split (College/Med/GSD/GSAS previously halted, other schools continuing) not yet reconciled. A separate group has acknowledged the ruling without changing processing: Penn, Michigan, UC Irvine, Boston University, Georgetown, Johns Hopkins, Sewanee, Lehigh, Rutgers–New Brunswick and MIT (MIT's own cancellations stand). Cornell and Washington University in St. Louis have reopened only narrower categories short of full reversion. No reversal of the ruling itself; University of Oklahoma and University of Georgia have each tightened their own CPT posture independently of the litigation."
   },
   {
    "name": "Retroactive cancellation spreading",
    "status": "tripped",
-   "detail": "Five schools have interrupted CPT a student already held: Davidson, MIT, Skidmore, University of South Florida and University of Massachusetts Amherst. UMass Amherst's own page says rescinded CPT \"are not able to resume those activities for the remainder of the fall semester,\" even after the 17 Nov injunction — the only one of the five shown to persist despite the court order rather than an open question of timing. MIT's own page acknowledges the ruling but states no reversal of its cancellations. No sixth school found as of 12 Dec 12:09 UTC."
+   "detail": "Six schools have interrupted CPT a student already held: Davidson, MIT, Skidmore, University of South Florida, University of Massachusetts Amherst and, newly found 12 Dec 18:10 UTC via the .edu sweep, Wayne State. Wayne State's own Immigration Updates page (oip.wayne.edu/oiss/immigration-updates) says a Fall 2026 CPT authorisation \"will be rescinded\" if required documentation doesn't show the training meets the updated standard, and separately confirms some students' CPT was already \"denied or...canceled\" under the August guidance, warning not to assume it's reinstated post-17-Nov-ruling. UMass Amherst's own page says rescinded CPT \"are not able to resume those activities for the remainder of the fall semester,\" even after the 17 Nov injunction. MIT's own page acknowledges the ruling but states no reversal of its cancellations."
   }
  ],
  "tiers": [
@@ -51,6 +51,10 @@
     {
      "name": "University of Massachusetts Amherst",
      "note": "newly found 25 Nov via the .edu sweep on Global Affairs' own CPT page (umass.edu) — students whose CPT was rescinded under the August SEVP guidance 'are not able to resume those activities for the remainder of the fall semester,' even after the 17 Nov injunction; new/future CPT requests may proceed again, but the fall rescission itself stands — the first of the five cancellations confirmed to survive the court order."
+    },
+    {
+     "name": "Wayne State",
+     "note": "newly found 12 Dec via the .edu sweep on OISS's own Immigration Updates page (oip.wayne.edu/oiss/immigration-updates) — 'effective immediately, CPT may only be authorized when it is an integral and essential part of the established curriculum'; the page states a Fall 2026 CPT authorisation 'will be rescinded' if required documentation doesn't show the training meets that standard, and separately confirms some students' CPT requests were already 'denied or...canceled,' warning students 'should not assume' a denied or canceled authorisation 'has been reinstated' even after the 17 Nov injunction; OISS says it is reviewing the ruling's effect and promised more guidance."
     }
    ]
   },
@@ -85,10 +89,6 @@
      "note": "re-verified 19 Nov on ISSS's own blog (blogs.illinois.edu/view/8569) — a 17 Nov post on the injunction says ISSS will resume issuing CPT that is integral to the curriculum, tied to a required class with a formal work component, or thesis-related, while the injunction is in place; a final ruling is still pending; existing-approval treatment not mentioned. Not a reversion to the pre-August standard; previously approved CPT not affected per the standing 24 Aug notice"
     },
     {
-     "name": "UC Davis",
-     "note": "2 Sept SISS notice, verified 8 Sept — new Course Credit CPT paused; Degree-Requirement CPT continues; students with an already-issued CPT I-20 may proceed with that opportunity"
-    },
-    {
      "name": "U Michigan",
      "note": "28 Aug, verified 8 Sept — CPT approved only where mandatory for all students; previously approved CPT may continue. 18 Nov: International Center's own injunction post says it's reviewing and will issue updated guidance, meanwhile new non-required CPT requests should wait; joins Columbia/UW/UCSD/BU/UCI in acknowledging without changing processing yet. 20 Nov: same post still 403's to direct fetch; no change confirmable"
     },
@@ -97,12 +97,8 @@
      "note": "August halt, verified 9 Sept; current CPT authorisation continues through I-20 dates unless ISSS says otherwise. 17 Nov: ISSS's own CPT page (dateModified 18 Nov) still only says 'Penn is covered by the court's order,' no processing change described. 20 Nov, per the Daily Pennsylvanian (ISSS Executive Director's 18 Nov email): 'while the court's order remains in effect, ISSS will not apply the August broadcasts' requirement that practical training be mandatory for every student' — a step toward reversal not yet reflected on Penn's own page; tier held pending confirmation"
     },
     {
-     "name": "CU Boulder",
-     "note": "20 Aug, verified 9 Sept on the ISSS FAQ — students already authorised for Fall 2026 CPT may continue their internship"
-    },
-    {
      "name": "Duke",
-     "note": "verified 10 Sept on visaservices.duke.edu — CPT must be integral to the curriculum, required of all students in the programme and under a cooperative agreement (guidance communicated 12 and 24 Aug); students currently on CPT need take no action and continue under their current form"
+     "note": "re-verified 12 Dec directly on visaservices.duke.edu — unchanged: CPT must be integral to the curriculum, required of all students in the programme and under a cooperative agreement (guidance communicated 12 and 24 Aug); no mention of the 17 Nov ruling; students currently on CPT need take no action and continue under their current form"
     },
     {
      "name": "Wesleyan",
@@ -114,7 +110,7 @@
     },
     {
      "name": "Rutgers–New Brunswick",
-     "note": "3 Sept alert on Rutgers Global's own alerts page (not the generic main CPT page) — CPT authorised only where mandatory for all students to graduate, or for grad thesis/dissertation work needing resources unavailable at Rutgers; previously approved CPT may continue"
+     "note": "3 Sept alert on Rutgers Global's own alerts page — CPT authorised only where mandatory for all students to graduate, or for grad thesis/dissertation work needing resources unavailable at Rutgers; previously approved CPT may continue. Re-verified 12 Dec directly — a new 17 Nov alert, 'Federal Court Temporarily Blocks August 2026 CPT Guidance,' acknowledges the injunction but says CPT requests 'will continue to be reviewed under current university and federal guidance'; no reversion to the pre-August standard stated; joins the acknowledged-without-change cohort."
     },
     {
      "name": "NYU",
@@ -628,8 +624,16 @@
      "note": "moved from 'honored' 11 Dec — ISEO's own CPT page (iseo.ucsd.edu/student-services/working-in-us/f1-cpt.html), direct-fetched, now says ISEO 'will resume CPT authorization practices and procedures effective Monday, December 14' following the 17 Nov injunction; a separate ISEO Immigration Policy Updates page still carries the older 'reviewing with Legal Counsel' language, not yet reconciled; 24th full reversion; existing-approval treatment not separately addressed (already honoured throughout)."
     },
     {
+     "name": "CU Boulder",
+     "note": "moved from 'honored' 12 Dec — ISSS's own 19 Nov notice (colorado.edu/isss/2026/11/19/federal-court-temporarily-blocks-curricular-practical-training-cpt-restrictions), direct-fetched, says 'ISSS will return to the internal CPT process that was in place before the August 2026 Broadcast Messages were issued,' following the 17 Nov injunction; 25th full reversion; existing-approval treatment not addressed; the order 'could change or overturn' on appeal."
+    },
+    {
+     "name": "UC Davis",
+     "note": "moved from 'honored' 12 Dec — SISS's own 23 Nov news update (siss.ucdavis.edu/news/federal-government-updates-international-students-and-scholars), direct fetch 403'd but confirmed via two independent WebSearch-snippet reads, says SISS will resume processing Course Credit CPT requests for winter quarter following the 17 Nov injunction; Degree-Requirement CPT was never paused; 26th full reversion; existing-approval treatment not separately addressed; some department pages (CS, Statistics) still show the older pause notice, not yet reconciled."
+    },
+    {
      "name": "Claremont McKenna",
-     "note": "checked every run — 12 Dec 06:09 UTC: a fresh cmc.edu/tsl.news search again surfaced only the same “How to apply for CPT” page, SIE Program FAQ and the same stale 9 Oct 2026 tsl.news piece on 5C CPT restrictions generally; nothing new; tier unchanged."
+     "note": "checked every run — 12 Dec 18:10 UTC: a fresh cmc.edu/tsl.news search again surfaced only the same “How to apply for CPT” page, SIE Program FAQ and the same stale 9 Oct 2026 tsl.news piece on 5C CPT restrictions generally; nothing new; tier unchanged."
     }
    ]
   },
@@ -689,6 +693,10 @@
  "context": "First CPT-specific litigation: on 5 Oct a coalition (AAU, Presidents' Alliance on Higher Education and Immigration, NAFSA, AICUM) sued DHS in federal court in Massachusetts over the Aug 12/24 BCMs, calling them procedurally invalid and impermissibly retroactive; case is Association of American Universities et al. v. U.S. Department of Homeland Security et al., No. 1:26-cv-14520 (D. Mass.). After a 6 Nov hearing, US District Judge Julia Kobick ruled 17 Nov 2026, granting a preliminary injunction and stay of agency action barring DHS from enforcing the Aug 12/24 BCMs as likely arbitrary and capricious under the APA. Not a final ruling; DHS may appeal and has declined to comment. Schools are reacting unevenly to the ruling rather than uniformly reverting — twenty-four (Buffalo, Alabama, UT Dallas, UC Berkeley, Middlebury, George Washington, Minnesota, Pittsburgh, Northwestern, UT Southwestern, Ohio State, Yale, RPI, California State University Long Beach, Smith, University of Arizona, University of Oregon, University of Washington, University of Wisconsin–Madison, California State University East Bay, Columbia, Harvard, Illinois Institute of Technology and UC San Diego) have reverted or announced reversion to pre-August standards as of 11 Dec, most citing the ruling but five (Northwestern, RPI, Smith, University of Oregon, CSU East Bay) silently and without citing it, Columbia's and Harvard's each confirmed only via their own student newspaper rather than a direct page read, Wisconsin–Madison explicitly as a conditional, revocable authorization pending the litigation, and UC San Diego's effective only from 14 Dec; several more (Boston University, Michigan, UC Irvine, Penn) are reviewing or have only acknowledged the ruling with no change yet; and DHS's own tripwire pages still have not been updated to reflect it. DHS has not appealed the CPT injunction itself — the one CPT-adjacent First Circuit appeal on record belongs to the separate duration-of-status case. No third broadcast message. DHS's prior stated position: 'nothing about these regulations has changed.' ICE is auditing schools, with SEVP decertification as the stated risk. Immigration attorneys flag a retroactive-scrutiny risk — past CPT revisited at the OPT, STEM-OPT or H-1B stage. The common institutional reading of the pre-injunction standard: integral to the curriculum, required of all students in the programme for degree completion, a documented cooperative agreement with the employer, and DSO authorisation before training begins.",
  "runs": [
   {
+   "date": "2026-12-12 18:10 UTC",
+   "summary": "New sixth retroactive cancellation: Wayne State's own OISS page, found via the .edu sweep, says a Fall 2026 CPT authorisation 'will be rescinded' if documentation doesn't meet the updated standard, and confirms some CPT was already denied or canceled. CU Boulder and UC Davis also reverted to pre-August standards (25th and 26th full reversions). DHS tripwires, Tufts and Claremont McKenna unchanged. Rotation checks (Rutgers, Duke) unchanged in substance."
+  },
+  {
    "date": "2026-12-12 12:09 UTC",
    "summary": "No school changed tier. DHS's two tripwire pages, Tufts and Claremont McKenna unchanged on direct check; a fresh appeal/Federal Register search again found no DHS appeal of the CPT injunction. Rotation checks (Bowling Green State, Swarthmore, Bryn Mawr, Wake Forest) unchanged. Still five cancellations, 24 reversions."
   },
@@ -723,10 +731,6 @@
   {
    "date": "2026-12-10 12:11 UTC",
    "summary": "No school changed tier. DHS's two tripwire pages, Tufts (via search snippet) and Claremont McKenna unchanged on direct check; a fresh appeal/Federal Register search found no DHS appeal of the CPT injunction. Rotation checks (University of Alabama, UT Dallas, Boston College, UConn) unchanged, each re-confirmed with a fresh citation. Leading-indicator, newspaper and .edu sweeps surfaced nothing new. Still 22 reversions, five cancellations."
-  },
-  {
-   "date": "2026-12-10 06:12 UTC",
-   "summary": "Harvard moved unstated→clear, the 22nd full reversion: the Harvard Crimson (9 Dec) reports HIO told students by email on 20 Nov it 'will consider and evaluate requests for elective CPT' post-injunction; hio.harvard.edu itself unchanged since Sept, confirmed only via newspaper. DHS tripwires, Tufts and Claremont McKenna unchanged on direct fetch. Rotation checks (Furman, Kenyon, Connecticut College, Buffalo) unchanged. Still five cancellations."
   }
  ]
 }

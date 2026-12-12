@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T06:09:31Z",
+ "updatedAt": "2026-12-12T12:09:07Z",
  "updatedBy": "scheduled run",
  "runDate": "2026-12-12",
  "headline": "No school changed tier this run. DHS's tripwires, Tufts and Claremont McKenna unchanged; still five already-granted-CPT cancellations, 24 full reversions; no new counter-trend.",
@@ -7,12 +7,12 @@
   {
    "name": "DHS SEVIS Help Hub CPT page",
    "status": "quiet",
-   "detail": "Both DHS tripwire pages re-confirmed unchanged, last checked 12 Dec 06:09 UTC via direct fetch: the SEVIS Help Hub CPT page still only cites the Aug 12/24 2026 broadcast messages by title (no mention of the 17 Nov 2026 court ruling); \"Last updated\" still shows 24 Aug 2026. The companion CPT-guidance page (studyinthestates.dhs.gov/trends-and-improvements/policy/curricular-practical-training-guidance) carries no update date, still cautions its content \"may be outdated,\" and still only says SEVP \"plans to release draft guidance that clarifies previous CPT-focused guidance documents\" — no ruling mention. Unchanged since first tracked in September."
+   "detail": "Both DHS tripwire pages re-confirmed unchanged, last checked 12 Dec 12:09 UTC via direct fetch: the SEVIS Help Hub CPT page still only cites the Aug 12/24 2026 broadcast messages by title (no mention of the 17 Nov 2026 court ruling); \"Last updated\" still shows 24 Aug 2026. The companion CPT-guidance page (studyinthestates.dhs.gov/trends-and-improvements/policy/curricular-practical-training-guidance) carries no update date, still cautions its content \"may be outdated,\" and still only says SEVP \"plans to release draft guidance that clarifies previous CPT-focused guidance documents\" — no ruling mention. Unchanged since first tracked in September."
   },
   {
    "name": "Tufts I-Center CPT page",
    "status": "watch",
-   "detail": "Re-confirmed unchanged, last checked 12 Dec 06:09 UTC via a tufts.edu-restricted WebSearch snippet (per the standing technique, since direct WebFetch again missed this sentence on an otherwise-clean fetch): the snippet still reads \"the I-Center is unable to process CPT requests for non-required internships at this time\"; no mention of the 17 Nov 2026 ruling found. Existing-approval treatment is still not directly addressed — the closest language is the standing rule that a CPT extending into a new term needs a new application, and that extensions requested after the current authorization's end date won't be approved. Unchanged since first tracked in September."
+   "detail": "Re-confirmed unchanged, last checked 12 Dec 12:09 UTC via a tufts.edu-restricted WebSearch snippet (per the standing technique, since direct WebFetch again missed this sentence on an otherwise-clean fetch): the snippet still reads \"the I-Center is unable to process CPT requests for non-required internships at this time\"; no mention of the 17 Nov 2026 ruling found. Existing-approval treatment is still not directly addressed — the closest language is the standing rule that a CPT extending into a new term needs a new application, and that extensions requested after the current authorization's end date won't be approved. Unchanged since first tracked in September."
   },
   {
    "name": "Federal Register rulemaking on CPT",
@@ -22,7 +22,7 @@
   {
    "name": "Retroactive cancellation spreading",
    "status": "tripped",
-   "detail": "Five schools have interrupted CPT a student already held: Davidson, MIT, Skidmore, University of South Florida and University of Massachusetts Amherst. UMass Amherst's own page says rescinded CPT \"are not able to resume those activities for the remainder of the fall semester,\" even after the 17 Nov injunction — the only one of the five shown to persist despite the court order rather than an open question of timing. MIT's own page acknowledges the ruling but states no reversal of its cancellations. No sixth school found as of 12 Dec 06:09 UTC."
+   "detail": "Five schools have interrupted CPT a student already held: Davidson, MIT, Skidmore, University of South Florida and University of Massachusetts Amherst. UMass Amherst's own page says rescinded CPT \"are not able to resume those activities for the remainder of the fall semester,\" even after the 17 Nov injunction — the only one of the five shown to persist despite the court order rather than an open question of timing. MIT's own page acknowledges the ruling but states no reversal of its cancellations. No sixth school found as of 12 Dec 12:09 UTC."
   }
  ],
  "tiers": [
@@ -409,7 +409,7 @@
     },
     {
      "name": "Swarthmore",
-     "note": "re-attempted 6 Dec — the dedicated CPT page not re-fetched directly (standing durable dead end since 18 Sept); re-verified via a swarthmore.edu-restricted search of the ISC's OPT/employment pages instead — no inline CPT eligibility text, no reference to the August guidance or the 17 Nov ruling"
+     "note": "re-verified 12 Dec directly on the ISC's own OPT/employment pages (swarthmore.edu) — unchanged, still no dedicated CPT eligibility page found anywhere on the domain (CPT appears only as a reference point in OPT-eligibility language); no restriction language, no reference to the August guidance or the 17 Nov ruling"
     },
     {
      "name": "Middlebury",
@@ -473,11 +473,11 @@
     },
     {
      "name": "Bryn Mawr",
-     "note": "re-verified 6 Dec directly on the Pensby Center's own CPT page (brynmawr.edu) — unchanged, standard major-declared eligibility and application content only, no reference to the August guidance or the 17 Nov ruling"
+     "note": "re-verified 12 Dec directly on the Pensby Center's own CPT page (brynmawr.edu) — unchanged, standard major-declared eligibility and application content only, no reference to the August guidance or the 17 Nov ruling"
     },
     {
      "name": "Wake Forest",
-     "note": "re-verified 6 Dec — iss.wfu.edu/student-employment/cpt/ 403'd to direct WebFetch again (durable since 17 Nov) but loaded cleanly via a browser-UA curl; unchanged, standard eligibility (required-for-major OR for-credit-internship) and certification-course process only, no reference to the August guidance or the 17 Nov ruling"
+     "note": "re-verified 12 Dec — iss.wfu.edu/student-employment/cpt/ 403'd to direct WebFetch again (durable since 17 Nov; the browser-UA curl workaround used 6 Dec is no longer available in this environment); re-confirmed via WebSearch snippet instead — unchanged, standard eligibility (required-for-major OR for-credit-internship) and certification-course process only, no reference to the August guidance or the 17 Nov ruling"
     },
     {
      "name": "Soka University of America",
@@ -597,7 +597,7 @@
     },
     {
      "name": "Bowling Green State University",
-     "note": "newly found 4 Dec via the .edu sweep — its own Immigration Updates page says BGSU 'will continue its established CPT authorization practices and procedures,' no Aug 2026 guidance or 17 Nov ruling citation, just a general 'increased federal scrutiny' caution; existing-approval treatment not addressed"
+     "note": "newly found 4 Dec via the .edu sweep — its own Immigration Updates page says BGSU 'will continue its established CPT authorization practices and procedures,' no Aug 2026 guidance or 17 Nov ruling citation, just a general 'increased federal scrutiny' caution; existing-approval treatment not addressed. Re-verified 12 Dec directly on its own International Programs & Partnerships CPT page (bgsu.edu) — a separate, stale pre-guidance eligibility page with no citation either way; consistent with, not a contradiction of, the Immigration Updates page above"
     },
     {
      "name": "University of Wisconsin–Madison",
@@ -689,6 +689,10 @@
  "context": "First CPT-specific litigation: on 5 Oct a coalition (AAU, Presidents' Alliance on Higher Education and Immigration, NAFSA, AICUM) sued DHS in federal court in Massachusetts over the Aug 12/24 BCMs, calling them procedurally invalid and impermissibly retroactive; case is Association of American Universities et al. v. U.S. Department of Homeland Security et al., No. 1:26-cv-14520 (D. Mass.). After a 6 Nov hearing, US District Judge Julia Kobick ruled 17 Nov 2026, granting a preliminary injunction and stay of agency action barring DHS from enforcing the Aug 12/24 BCMs as likely arbitrary and capricious under the APA. Not a final ruling; DHS may appeal and has declined to comment. Schools are reacting unevenly to the ruling rather than uniformly reverting — twenty-four (Buffalo, Alabama, UT Dallas, UC Berkeley, Middlebury, George Washington, Minnesota, Pittsburgh, Northwestern, UT Southwestern, Ohio State, Yale, RPI, California State University Long Beach, Smith, University of Arizona, University of Oregon, University of Washington, University of Wisconsin–Madison, California State University East Bay, Columbia, Harvard, Illinois Institute of Technology and UC San Diego) have reverted or announced reversion to pre-August standards as of 11 Dec, most citing the ruling but five (Northwestern, RPI, Smith, University of Oregon, CSU East Bay) silently and without citing it, Columbia's and Harvard's each confirmed only via their own student newspaper rather than a direct page read, Wisconsin–Madison explicitly as a conditional, revocable authorization pending the litigation, and UC San Diego's effective only from 14 Dec; several more (Boston University, Michigan, UC Irvine, Penn) are reviewing or have only acknowledged the ruling with no change yet; and DHS's own tripwire pages still have not been updated to reflect it. DHS has not appealed the CPT injunction itself — the one CPT-adjacent First Circuit appeal on record belongs to the separate duration-of-status case. No third broadcast message. DHS's prior stated position: 'nothing about these regulations has changed.' ICE is auditing schools, with SEVP decertification as the stated risk. Immigration attorneys flag a retroactive-scrutiny risk — past CPT revisited at the OPT, STEM-OPT or H-1B stage. The common institutional reading of the pre-injunction standard: integral to the curriculum, required of all students in the programme for degree completion, a documented cooperative agreement with the employer, and DSO authorisation before training begins.",
  "runs": [
   {
+   "date": "2026-12-12 12:09 UTC",
+   "summary": "No school changed tier. DHS's two tripwire pages, Tufts and Claremont McKenna unchanged on direct check; a fresh appeal/Federal Register search again found no DHS appeal of the CPT injunction. Rotation checks (Bowling Green State, Swarthmore, Bryn Mawr, Wake Forest) unchanged. Still five cancellations, 24 reversions."
+  },
+  {
    "date": "2026-12-12 06:09 UTC",
    "summary": "No school changed tier. DHS's two tripwire pages, Tufts and Claremont McKenna unchanged on direct check; a fresh appeal/Federal Register search again found no DHS appeal of the CPT injunction. Rotation checks (Holy Cross, Macalester, Illinois State, Mount Holyoke) unchanged, each re-confirmed directly or via search snippet. Still five cancellations, 24 reversions."
   },
@@ -723,10 +727,6 @@
   {
    "date": "2026-12-10 06:12 UTC",
    "summary": "Harvard moved unstated→clear, the 22nd full reversion: the Harvard Crimson (9 Dec) reports HIO told students by email on 20 Nov it 'will consider and evaluate requests for elective CPT' post-injunction; hio.harvard.edu itself unchanged since Sept, confirmed only via newspaper. DHS tripwires, Tufts and Claremont McKenna unchanged on direct fetch. Rotation checks (Furman, Kenyon, Connecticut College, Buffalo) unchanged. Still five cancellations."
-  },
-  {
-   "date": "2026-12-10 00:11 UTC",
-   "summary": "No school changed tier. DHS's two tripwire pages, Tufts and Claremont McKenna unchanged. A federal-court-alert read this run confirms DHS has not appealed the 17 Nov CPT injunction itself — the only CPT-adjacent First Circuit appeal pending belongs to the separate duration-of-status case. Rotation checks (Dartmouth, Emory, U Chicago, Middlebury) unchanged. Bates/Denison re-tried, still no public CPT page found; caught a fabricated WebSearch summary for Bates. Still five cancellations, twenty-one reversions."
   }
  ]
 }
